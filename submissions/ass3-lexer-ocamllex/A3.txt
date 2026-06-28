@@ -1,0 +1,20 @@
+
+identifier ifthen
+identifier _then
+op : -
+keyword then 
+int:4
+op: +
+error
+
+identifier if
+int :4
+identifier _
+identifier 
+int: 5
+identifier then 
+op +
+identifier b
+
+
+ 

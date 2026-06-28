@@ -1,0 +1,49 @@
+% Test case 1: Check if a number has type intT
+ hastype([(a, intT), (b, boolT)], 42, boolT).
+
+% Test case 2: Check if a boolean value has type boolT
+ hastype(_, true, intT).
+
+% Test case 3: Check if a variable has a specific type in the context
+ hastype([(a, intT), (b, boolT)], a, boolT).
+ hastype([(a, intT), (b, boolT)], b, boolT).
+
+% Test case 4: Check if addition of two integers has type intT
+ hastype([(a, intT), (b, intT)], a + b, intT).
+
+% Test case 5: Check if subtraction of two integers has type intT
+ hastype([(a, intT), (b, intT)], a - b, intT).
+
+% Test case 6: Check if multiplication of two integers has type intT
+ hastype([(a, intT), (b, intT)], a * b, intT).
+
+% Test case 7: Check if division of two integers has type intT
+ hastype([(a, intT), (b, intT)], a / b, intT).
+
+% Test case 8: Check if logical AND of two booleans has type boolT
+ hastype([(a, boolT), (b, boolT)], a /\ b, boolT).
+
+% Test case 9: Check if logical OR of two booleans has type boolT
+ hastype([(a, boolT), (b, boolT)], a \/ b, boolT).
+
+% Test case 10: Check if logical NOT of a boolean has type boolT
+ hastype([(a, boolT)], \+a, boolT).
+
+% Test case 11: Check if equality comparison has type boolT
+ hastype([(a, intT), (b, intT)], a =:= b, boolT).
+
+% Test case 12: Check if greater than comparison has type boolT
+ hastype([(a, intT), (b, intT)], a > b, boolT).
+
+% Test case 13: Check if greater than or equal to comparison has type boolT
+ hastype([(a, intT), (b, intT)], a >= b, boolT).
+
+% Test case 14: Check if less than comparison has type boolT
+ hastype([(a, intT), (b, intT)], a < b, boolT).
+
+% Test case 15: Check if less than or equal to comparison has type boolT
+ hastype([(a, intT), (b, intT)], a =< b, boolT).
+
+% Test case 16: Check if not equal to comparison has type boolT
+ hastype([(a, intT), (b, intT)], a =\= b, boolT).
+
